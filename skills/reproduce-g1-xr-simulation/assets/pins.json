@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "profile": "g1-29-xrobotoolkit-2026-11-17-followup",
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "os_id": "ubuntu",
+    "version_id": "24.04",
+    "python": "3.12"
+  },
+  "repositories": {
+    "integration": {
+      "url": "https://github.com/MoissanClub/unitree_g1_lerobot.git",
+      "revision": "dcdc0d13ff77fa9d0bda2a0e526b59f956242a6d"
+    },
+    "plugin": {
+      "url": "https://github.com/MoissanClub/lerobot_teleoperator_g1_vr.git",
+      "revision": "5017cc3cf521b32ca01b4f7b9abb2fe20de0c473"
+    },
+    "lerobot": {
+      "url": "https://github.com/MoissanClub/lerobot.git",
+      "revision": "d5e400bcefeccc93ba956ce876530e5283512df1"
+    }
+  },
+  "artifacts": {
+    "quest_apk": {
+      "filename": "XRoboToolkit-Quest-1.0.1.apk",
+      "url": "https://github.com/XR-Robotics/XRoboToolkit-Unity-Client-Quest/releases/download/v1.0.1/XRoboToolkit-Quest-1.0.1.apk",
+      "sha256": "c8a077451e7f6b66ca688668d7b32f5a6a6c19a8c0fa4657f2e1344493c174df"
+    },
+    "pc_service": {
+      "filename": "XRoboToolkit_PC_Service_1.0.0_ubuntu_24.04_amd64.deb",
+      "url": "https://github.com/XR-Robotics/XRoboToolkit-PC-Service/releases/download/v1.0.0/XRoboToolkit_PC_Service_1.0.0_ubuntu_24.04_amd64.deb",
+      "sha256": "bce661f0be0b8a246ceecb2e5f1675a81c26b834648dc7fdf23f8c0bfe2a5d19"
+    },
+    "miniforge": {
+      "filename": "Miniforge3-Linux-x86_64-26.9.4-2.sh",
+      "url": "https://github.com/conda-forge/miniforge/releases/download/26.9.4-2/Miniforge3-Linux-x86_64.sh",
+      "sha256": "bbaf16b3897da24c4be50315934ba74848f617b4495982841d6a0a60e0edbbdf"
+    }
+  },
+  "versions": {
+    "sdk": "1.1.0",
+    "mujoco": "3.12.0",
+    "pinocchio": "3.9.0",
+    "recorded_python": "3.12.14",
+    "recorded_numpy": "2.2.6"
+  },
+  "model": {
+    "filename": "g1_29.urdf",
+    "sha256": "8bbf006633fc50b616f665c7a970780cc296577a0adfd7d28b049e751c238735",
+    "hub_repository": "lerobot/unitree-g1-mujoco",
+    "hub_revision": "a38dc8617f0fca51b38e9354dc58ee35ad850fb5"
+  },
+  "scripts": {
+    "precheck": "lab/g1_vr/01_precheck.sh",
+    "record": "lab/g1_vr/02_record_trace.sh",
+    "validate": "lab/g1_vr/03_check_trace.sh",
+    "replay": "lab/g1_vr/04_replay_trace.sh",
+    "live": "lab/g1_vr/05_live_e2e.sh",
+    "synthesize": "tools/synthesize_g1_vr_trace.py"
+  },
+  "system_packages": [
+    "git",
+    "curl",
+    "adb",
+    "python3.12-venv",
+    "ffmpeg",
+    "speech-dispatcher",
+    "speech-dispatcher-espeak-ng",
+    "iproute2",
+    "libgl1",
+    "libegl1",
+    "libglfw3",
+    "libxcb-cursor0",
+    "libvulkan1",
+    "x11-xserver-utils",
+    "x11-utils"
+  ],
+  "android_package": "com.xrobotoolkit.client.quest",
+  "scope": "simulation_only",
+  "evidence_limit": "Historical qualitative milestone; post-run candidate needs live validation. Geometric calibration and full dependency lock are not established."
+}

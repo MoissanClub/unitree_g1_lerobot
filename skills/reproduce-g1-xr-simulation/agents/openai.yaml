@@ -1,0 +1,15 @@
+interface:
+  display_name: Reproduce G1 XR Simulation
+  short_description: Install and reproduce Quest-controlled G1 simulation
+  default_prompt: Use $reproduce-g1-xr-simulation to install the pinned dependencies
+    and reproduce the Quest Pro XRoboToolkit G1-29 MuJoCo experiment on this Ubuntu
+    workstation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

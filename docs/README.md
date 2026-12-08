@@ -18,6 +18,7 @@ not redefine project scope, branch policy, architecture, or priorities.
 
 | Guide | Scope |
 |---|---|
+| [Quest Pro / XRoboToolkit reproduction skill](../skills/reproduce-g1-xr-simulation/SKILL.md) | Agent-guided Ubuntu setup and the pinned November 17 G1-29 simulation follow-up; staged input, replay, live/video evidence |
 | [Coworker installation](coworker-installation.md) | Default pinned native VR-simulation release; installation and one operator launcher |
 | [Coworker latest development](coworker-latest.md) | Latest integration checkout, environment refresh and verification; helper publication prerequisite |
 | [Development workspace](development-workspace.md) | Local branch-aware helper, dependency/provenance checks; helper publication remains separate |
