@@ -80,6 +80,7 @@ See [exact verification evidence](docs/branch-stack-verification.md).
 
 ## Operator and Diagnostic References
 
+- [Quest Pro / XRoboToolkit experiment reproduction skill](skills/reproduce-g1-xr-simulation/SKILL.md): pinned setup, trace validation, replay and guided live simulation
 - [Pinned installer and three-process launcher](docs/coworker-installation.md)
 - [Preserved experimental DDS workflow](docs/operator-guide.md), [camera/video](docs/camera-streaming.md)
 - [Model and IK geometry](docs/independent-geometry.md), [motor comparisons](docs/motor-config-comparison.md)
